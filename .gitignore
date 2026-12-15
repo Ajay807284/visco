@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.env
+visco_memory.json
+visco_facts.json
+visco_tts.mp3
+tamil_*.mp3
+tamil_test*.txt
